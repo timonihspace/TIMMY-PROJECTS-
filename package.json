@@ -1,0 +1,33 @@
+{
+  "name": "timmyai-stream",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TIMMYAI STREAM - Real-time AI & tech news aggregator",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "next build",
+    "start": "NODE_ENV=production node server.js",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "socket.io": "4.7.5",
+    "socket.io-client": "4.7.5",
+    "rss-parser": "3.13.0",
+    "zustand": "4.5.4",
+    "clsx": "2.1.1",
+    "lucide-react": "0.408.0",
+    "fuse.js": "7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "autoprefixer": "10.4.19",
+    "postcss": "8.4.39",
+    "tailwindcss": "3.4.6",
+    "typescript": "5.5.3"
+  }
+}
